@@ -500,6 +500,12 @@ main > section {
   font-weight: 800;
 }
 
+.previous-deadline {
+  display: block;
+  opacity: 0.75;
+  text-align: right;
+}
+
 .deadline-note {
   margin: 0.65rem 0 0;
   font-size: 0.85rem;
